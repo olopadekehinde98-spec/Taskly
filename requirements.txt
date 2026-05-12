@@ -1,0 +1,2 @@
+# CloudDesk dependencies
+# Add third-party packages here as needed
